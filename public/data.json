@@ -1,0 +1,146 @@
+[
+  {
+    "word": "anatomy",
+    "hint": "anatomical term",
+    "img": "/images/terminology/anatomy.jpg",
+    "explain": "Form, structure, arrangement and gross function of the body's tissues and organs"
+  },
+  {
+    "word": "physiology",
+    "hint": "anatomical term",
+    "img": "/images/terminology/physiology.png",
+    "explain": "Functions of the body and its parts"
+  },
+  {
+    "word": "transverse",
+    "hint": "anatomical plane",
+    "img": "/images/terminology/transverse.jpg",
+    "explain": "Perpendicular to the long axis of a body or body part"
+  },
+  {
+    "word": "median",
+    "hint": "anatomical plane",
+    "img": "/images/terminology/median.jpeg",
+    "explain": "Divides body into equal left and right halves"
+  },
+  {
+    "word": "sagittal",
+    "hint": "anatomical plane",
+    "img": "/images/terminology/sagittal.jpeg",
+    "explain": "Parallel to the median plane"
+  },
+  {
+    "word": "dorsal",
+    "hint": "anatomical plane",
+    "img": "/images/terminology/dorsal-ventral.gif",
+    "explain": "Divides body into top and bottom (dorsal and ventral) parts"
+  },
+  {
+    "word": "ventral",
+    "hint": "anatomical plane",
+    "img": "/images/terminology/dorsal-ventral.gif",
+    "explain": "Divides body into top and bottom (dorsal and ventral) parts"
+  },
+  {
+    "word": "dorsal",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/dorsal-ventral-direction.png",
+    "explain": "Up"
+  },
+  {
+    "word": "ventral",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/dorsal-ventral-direction.png",
+    "explain": "Down"
+  },
+  {
+    "word": "palmar",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/palmar-plantar.jpg",
+    "explain": "Underside of front paw, extending up to carpus"
+  },
+  {
+    "word": "plantar",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/palmar-plantar.jpg",
+    "explain": "Underside of hind paw, extending up to hock"
+  },
+  {
+    "word": "cranial",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/cranial-caudal.png",
+    "explain": "Towards the head"
+  },
+  {
+    "word": "caudal",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/cranial-caudal.png",
+    "explain": "Towards the tail"
+  },
+  {
+    "word": "rostral",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/rostral.png",
+    "explain": "(on the head) Towards the snout"
+  },
+  {
+    "word": "proximal",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/proximal-distal.png",
+    "explain": "(to the limb) Towards the body"
+  },
+  {
+    "word": "distal",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/proximal-distal.png",
+    "explain": "(to the limb) Away from the body"
+  },
+  {
+    "word": "lateral",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/lateral-medial.png",
+    "explain": "Away from the median plane"
+  },
+  {
+    "word": "medial",
+    "hint": "anatomical direction",
+    "img": "/images/terminology/lateral-medial.png",
+    "explain": "Towards the median plane"
+  },
+  {
+    "word": "abduct",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/abduct-adduct.png",
+    "explain": "Rotation of the limb away from the body"
+  },
+  {
+    "word": "adduct",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/abduct-adduct.png",
+    "explain": "Rotation of the limb towards the body"
+  },
+  {
+    "word": "extension",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/extension-flexion.png",
+    "explain": "Rotation of the joint to make the joint angle bigger"
+  },
+  {
+    "word": "flexion",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/extension-flexion.png",
+    "explain": "Rotation of the joint to make the joint angle smaller"
+  },
+  {
+    "word": "supination",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/supination-pronation.png",
+    "explain": "Rotation of the limb outward"
+  },
+  {
+    "word": "pronation",
+    "hint": "anatomical movement",
+    "img": "/images/terminology/supination-pronation.png",
+    "explain": "Rotation of the limb inward"
+  }
+]

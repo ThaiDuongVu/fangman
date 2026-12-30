@@ -142,5 +142,173 @@
     "hint": "anatomical movement",
     "img": "/images/terminology/supination-pronation.png",
     "explain": "Rotation of the limb inward"
+  },
+  {
+    "word": "cell membrane",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cell-membrane.png",
+    "explain": "boundary between extracellular and intracellular compartments; controls passage of substances into and out of cell"
+  },
+  {
+    "word": "cilia",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cilia.png",
+    "explain": "fast phase of rhythmic beat propels mucus and fluid across luminal surface of cell in one direction"
+  },
+  {
+    "word": "flagellum",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/flagellum.png",
+    "explain": "thrashing movement of flagellum propels cell forward"
+  },
+  {
+    "word": "nucleus",
+    "hint": "part of a cell",
+    "img": "/images/nucleus",
+    "explain": "site of transcription; and production of ribosomal subunits"
+  },
+  {
+    "word": "nuclear envelope",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/nuclear-envelope.png",
+    "explain": "separates nucleus from surrounding cytosol; restricts movement of molecules into and out of nucleus"
+  },
+  {
+    "word": "chromatin",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/chromatin.png",
+    "explain": "DNA portion contains sequence code for making proteins and enzymes"
+  },
+  {
+    "word": "nucleolus",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/nucleolus.png",
+    "explain": "location of synthesis of ribosomal subunits"
+  },
+  {
+    "word": "cytosol",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cytosol.png",
+    "explain": "medium for transport of intracellular molecules and organelles; supports cell membrane"
+  },
+  {
+    "word": "cytoskeleton",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cytoskeleton.png",
+    "explain": "provides strength, structure, and support; maintains cell shape,and affects cell division, and movement of organelles"
+  },
+  {
+    "word": "centrioles",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/centrioles.png",
+    "explain": "duplicate prior to cell division; help anchor spindle fibers"
+  },
+  {
+    "word": "mitochondria",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/mitochondria.png",
+    "explain": "site of cellular respiration, produces ATP"
+  },
+  {
+    "word": "endoplasmic reticulum",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/endoplasmic-reticulum.png",
+    "explain": "rough ER produces, modifies and packages secretory proteins; smooth ER produces, modifies and packages lipids and carbohydrates"
+  },
+  {
+    "word": "ribosomes",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/ribosomes.png",
+    "explain": "site of protein synthesis"
+  },
+  {
+    "word": "golgi apparatus",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/golgi-apparatus.png",
+    "explain": "refines and alters molecules intended for both secretion and internal use; produces lyrosomes"
+  },
+  {
+    "word": "phospholipid bilayer",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/bilayer.jpeg",
+    "explain": "cell membrane: thin, flexible double layer of amphipathic lipid molecules"
+  },
+  {
+    "word": "diffusion",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/diffusion.png",
+    "explain": "kinetic movement of molecules from higher to lower concentration"
+  },
+  {
+    "word": "facilitated diffusion",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/facilitated-diffusion.png",
+    "explain": "selective carrier proteins assist in movement of molecules from higher to lower concentration"
+  },
+  {
+    "word": "osmosis",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/osmosis.png",
+    "explain": "passive movement of water through a semipermeable membrane from dilute solution to more concentrated one"
+  },
+  {
+    "word": "filtration",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/filtration.png",
+    "explain": "hydrostatic pressure (caused by the beating heart) forces liquid and small molecules through a membrane"
+  },
+  {
+    "word": "active transport",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/active-transport.png",
+    "explain": "active movement of molecules by specific carrier protein; molecules may move against concentration gradient"
+  },
+  {
+    "word": "phagocytosis",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/phagocytosis.png",
+    "explain": "cell engulfs solid subtances"
+  },
+  {
+    "word": "pinocytosis",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/pinocytosis.png",
+    "explain": "cell engulfs liquid substances"
+  },
+  {
+    "word": "receptor mediated",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/receptor-mediated.png",
+    "explain": "specialized protein receptors bind to ligands specific to receptors"
+  },
+  {
+    "word": "exocytosis",
+    "hint": "cell membrane process (transport)",
+    "img": "/images/cell-biology/exocytosis.png",
+    "explain": "excretion of waste products and secretion of manufactured substances"
+  },
+  {
+    "word": "microtubule",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cytoskeleton.jpg",
+    "explain": "girders for rigidity; make cilia and flagella"
+  },
+  {
+    "word": "intermediate filaments",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cytoskeleton.jpg",
+    "explain": "provides structural stability and anchors organelles"
+  },
+  {
+    "word": "microfilaments",
+    "hint": "part of a cell",
+    "img": "/images/cell-biology/cytoskeleton.jpg",
+    "explain": "movement, shape change, cell shape"
+  },
+  {
+    "word": "",
+    "hint": "",
+    "img": "/images/",
+    "explain": ""
   }
 ]

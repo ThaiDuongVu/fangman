@@ -83,6 +83,10 @@ const Game = () => {
     setGameState("post-game");
   }
 
+  useEffect(startGame, [startGame]);
+
+  //#endregion
+
   // Reveal a correct letter
   const revealLetter = async (word: string, letter: string) => {
     // Reveal text
@@ -132,10 +136,6 @@ const Game = () => {
     // Add letter to word list
     setGuessedLetters([...guessedLetters, letter]);
   }
-
-  //#endregion
-
-  useEffect(startGame, [startGame]);
 
   //#region Game components
 

@@ -70,6 +70,7 @@ const Game = () => {
       setWordData(wordData);
       setWordLetters(uniqueCharsInString(wordData.word));
       setCurrentGuess(wordData.word.replace(/\S/g, "_"));
+      console.log(uniqueCharsInString(wordData.word));
     });
   }, [])
 

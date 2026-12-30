@@ -6,8 +6,8 @@ export const clamp = (value: number, min: number, max: number): number =>
 export const getRandom = (min: number, max: number): number =>
   Math.random() * (max - min) + min;
 
-// Get an array of unique characters in a string
-export const uniqueCharsInString = (str: string) => [...new Set(str)]
+// Get an array of unique characters in a string (excluding whitespace)
+export const uniqueCharsInString = (str: string) => [...new Set(str.replace(/\s+/g, ""))]
 
 // Get an array of indices of a character in a string
 export const charIndicesInString = (str: string, char: string) => {
